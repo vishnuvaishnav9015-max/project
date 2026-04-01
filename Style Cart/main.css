@@ -1,0 +1,618 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== HEADER ===== */
+.sc-header {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+/* ===== TOP BAR ===== */
+.top-bar {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+/* ===== LOGO FIX ===== */
+.logo {
+  width: 240px;              /* logo width - adjust yahan */
+  height: 90px;              /* logo height - adjust yahan */
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* image properly fill kare, blank space ignore */
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+  display: flex;
+  width: 50%;
+  margin-right: 0;
+}
+
+.search-box input {
+  width: 100%;
+  height: 50px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  /* border-right: none; */
+  outline: none;
+  font-size: 14px;
+  border-radius: 10px;
+  margin-right: 5px;
+}
+
+.search-box button {
+  padding: 8px 16px;
+  border: none;
+  background: #ff4d6d;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #e63956;
+}
+
+/* ===== RIGHT MENU ===== */
+.right-menu a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #111;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.right-menu a:hover {
+  color: #ff4d6d;
+}
+
+/* ===== BOTTOM MENU ===== */
+.bottom-menu {
+  background: #fff;          /* WHITE NAVBAR */
+  padding: 10px 5%;
+  display: flex;
+  justify-content: flex-start;
+  border-top: 1px solid #ddd;
+}
+
+.bottom-menu a {
+  color: #111;               /* black text */
+  margin-right: 25px;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.bottom-menu a:hover {
+  color: #ff4d6d;
+}
+
+/* ===== RESPONSIVE (MOBILE) ===== */
+@media (max-width: 768px) {
+
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .logo {
+    width: 180px;
+    height: 70px;
+  }
+
+  .search-box {
+    width: 100%;
+    order: 3;
+  }
+
+  .right-menu {
+    order: 2;
+  }
+
+  .bottom-menu {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+
+
+
+
+/* Dropdown Container */
+
+
+/* ======produnct section======= */
+
+
+
+/* ===== RESET ===== */
+
+
+
+/* ===== Product Page Container ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+.products-page {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+
+/* Top bar */
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.results-text {
+  font-size: 16px;
+}
+
+.shop-all {
+  font-weight: bold;
+}
+
+/* Sort box */
+
+.sort-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort-box label {
+  font-size: 14px;
+}
+
+.sort-box select {
+  padding: 6px 10px;
+}
+
+/* Product grid */
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* Product card */
+
+.product-card {
+  background: #fff;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: 0 0 2px rgba(0,0,0,0.15);
+}
+
+.product-image {
+  background: #eee;
+  padding: 8px;
+}
+
+.product-image img {
+  width: 100%;
+  display: block;
+}
+
+/* Info area */
+
+.product-info {
+  padding: 8px 10px 10px;
+}
+
+.product-title {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.Buy{
+  width: 48px;
+  height: 25px;
+  background-color: blue;
+  color: white;
+  margin-left: 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.price {
+  color: #1a1a1a;
+  font-size: 18px;
+}
+
+.old-price {
+  font-size: 14px;
+  color: #777;
+  text-decoration: line-through;
+}
+
+.discount {
+  margin-left: auto;
+  background: #1fb51f;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .products-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+.products-row {
+  max-width: 1100px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* Card */
+
+.prod-card {
+  background: #fff;
+  border-radius: 3px;
+  box-shadow: 0 0 2px rgba(0,0,0,0.15);
+  overflow: hidden;
+}
+
+/* Image part */
+
+.prod-img {
+  background: #f8f8f8;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.prod-img img {
+  width: 100%;
+  display: block;
+}
+
+/* Info part */
+
+.prod-info {
+  padding: 8px 12px 12px;
+}
+
+.prod-title {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* Price row */
+
+.prod-price-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.prod-price {
+  font-size: 18px;
+}
+
+.prod-old {
+  font-size: 14px;
+  color: #777;
+  text-decoration: line-through;
+}
+
+.prod-off {
+  margin-left: auto;
+  background: #25b525;
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 2px;
+}
+
+.prod-off-big {
+  background: #f7a500; /* 40% off ke liye thoda alag color chaaho to */
+}
+
+/* Responsive */
+
+@media (max-width: 992px) {
+  .products-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .products-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .products-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* 3 cards per row */
+.products-row.three-cols {
+  max-width: 1100px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .products-row.three-cols {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .products-row.three-cols {
+    grid-template-columns: 1fr;
+  }
+}
+  
+.prod-img{
+    height: 250px;
+}
+
+
+#zx{
+    width: 250px;
+    background-color: #ffffff;
+    margin-left:50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Row of 4 products */
+.products-row {
+  max-width: 1200px;
+  margin: 25px auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.p-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.p-card:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* Image area */
+.p-img {
+  position: relative;
+  padding: 10px;
+  text-align: center;
+}
+
+.p-img img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Discount badge */
+.p-badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #1bb55c;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+/* Text area */
+.p-info {
+  padding: 10px 15px 15px;
+}
+
+.p-name {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.p-price {
+  font-size: 16px;
+  color: #000;
+}
+
+.p-old {
+  font-size: 13px;
+  color: #888;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+/* Responsive: 2 cards per row on tablet, 1 on mobile */
+@media (max-width: 900px) {
+  .products-row {
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .products-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== FOOTER CSS ===== */
+.footer {
+  background: #222;
+  color: #fff;
+  margin-top: 50px;
+  margin-bottom: 0;
+}
+
+.footer-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 0;
+  flex-wrap: wrap;
+}
+
+.footer-box {
+  width: 30%;
+}
+
+.footer-box h3,
+.footer-box h4 {
+  margin-bottom: 10px;
+}
+
+.footer-box a {
+  display: block;
+  color: #ccc;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.footer-box a:hover {
+  color: #ff4d6d;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 12px;
+  background: #111;
+  font-size: 14px;
+}

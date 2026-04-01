@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./main.css">
+
+
+<style>
+  :root {
+    --primary-color: #ec3c8c;
+    --dark-text: #2e2b44;
+    --light-text: #555;
+    --bg-color: #ffffff;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--dark-text);
+  }
+
+  /* HERO SECTION */
+  .hero {
+    text-align: center;
+    padding: 100px 20px 60px;
+  }
+
+  .hero .logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-bottom: 30px;
+    background: radial-gradient(circle, #fcd2e4, #f7a9c2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero .logo img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--dark-text);
+    margin-bottom: 20px;
+  }
+
+  .hero p {
+    color: var(--light-text);
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  /* STATS SECTION */
+  .stats {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 80px;
+  }
+
+  .stat-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+    padding: 50px 60px;
+    text-align: center;
+    width: 250px;
+    transition: all 0.4s ease;
+  }
+
+  .stat-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+  }
+
+  .stat-card h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+  }
+
+  .stat-card p {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark-text);
+    letter-spacing: 0.5px;
+  }
+
+  /* RESPONSIVE DESIGN */
+  @media (max-width: 992px) {
+    .hero h1 {
+      font-size: 42px;
+    }
+    .stat-card {
+      width: 200px;
+      padding: 40px 40px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .hero h1 {
+      font-size: 32px;
+    }
+    .stats {
+      flex-direction: column;
+      gap: 25px;
+    }
+    .stat-card {
+      width: 90%;
+      max-width: 350px;
+    }
+  }
+
+
+   .story-section {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 10%;
+      gap: 50px;
+    }
+
+    .story-image {
+      flex: 1 1 45%;
+    }
+
+    .story-image img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .story-content {
+      flex: 1 1 45%;
+    }
+
+    .story-content h2 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #111;
+    }
+
+    .story-content p {
+      font-size: 18px;
+      color: #444;
+      margin-bottom: 15px;
+    }
+
+    .story-content strong {
+      color: #e62a72; /* pink highlight */
+      font-weight: 600;
+    }
+
+    @media (max-width: 992px) {
+      .story-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .story-content {
+        flex: 1 1 100%;
+      }
+
+      .story-content h2 {
+        font-size: 36px;
+      }
+
+      .story-content p {
+        font-size: 16px;
+      }
+    }
+
+
+    .features {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    background-color: #f7f7f7;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #333;
+    font-size: 15px;
+  }
+
+  .feature-item i {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+  }
+
+  @media (max-width: 768px) {
+    .features {
+      flex-direction: column;
+      gap: 40px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+
+  <!-- ===== StyleCart Header ===== -->
+    <header class="sc-header">
+      <!-- TOP BAR -->
+      <div class="top-bar">
+        <!-- Logo -->
+        <div class="logo">
+          <img
+            src="./ChatGPT_Image_Dec_20__2025__11_41_54_AM-removebg-preview.png"
+            alt="StyleCart Logo"
+          />
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+          <input type="text" placeholder="Search for products..." />
+          <button>Search</button>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="right-menu">
+          <a href="./contact.html">Contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+      </div>
+
+      <!-- BOTTOM MENU -->
+      <nav class="bottom-menu">
+        <a href="./product.html">Shop</a>
+        <a href="./men.html">Men</a>
+        <a href="./product.html">Products</a>
+        <a href="./services.html">Services</a>
+        <a href="./header.html">Women</a>
+      </nav>
+    </header>
+
+  <section class="hero">
+    
+    <h1>Discover the World’s Top<br>Designers.</h1>
+    <p>We're on a mission to help professional designers earn a living doing work they take pride in.</p>
+
+    <div class="stats">
+      <div class="stat-card">
+        <h2>2009</h2>
+        <p>Founded</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>100%</h2>
+        <p>Remote</p>
+      </div>
+
+      <div class="stat-card">
+        <h2>22</h2>
+        <p>Humans</p>
+      </div>
+    </div>
+  </section>
+   
+
+  <section class="story-section">
+    <div class="story-image">
+      <img src="https://framerusercontent.com/images/WE4xusAjpKP1XLeEP0f1I0Xf4.jpg" alt="Our Story Team Image">
+    </div>
+
+    <div class="story-content">
+      <h2>Our Story</h2>
+      <p>Dribbble began in 2009 as a small, invite-only space for designers to share work and feedback. It quickly became known as the world’s “cool kids’ table,” where creativity, community, and craft came together.</p>
+
+      <p><strong>In 2021, we opened our doors to all designers.</strong> Dropping the invite-only model brought in fresh talent while keeping the trusted vibe that made Dribbble special.</p>
+
+      <p><strong>Then in 2024, we launched the Dribbble Marketplace.</strong> It was a game-changer. Designers could now sell work, land clients, and grow their income, all in one place.</p>
+
+      <p>Now, we’re focused on helping designers do work they’re proud of and get paid for it. We’ve shifted from ad-based to revenue-sharing, putting our mission at the core: helping creatives thrive creatively and financially. Supporting creativity isn’t just our motto. It’s the future we’re building together.</p>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature-item">
+      <i class="fas fa-lock"></i>
+      <p>Secure Payments</p>
+    </div>
+
+    <div class="feature-item">
+      <i class="fas fa-truck"></i>
+      <p>Shipping in India</p>
+    </div>
+
+    <div class="feature-item">
+      <i class="fas fa-thumbs-up"></i>
+      <p>Great Value & Quality</p>
+    </div>
+  </section>
+
+
+   <!-- ===== FOOTER START ===== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>StyleCart</h3>
+          <p>Your one-stop shop for trendy fashion.</p>
+        </div>
+
+        <div class="footer-box">
+          <h4>Quick Links</h4>
+          <a href="./contact.html">contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+
+        <div class="footer-box">
+          <h4>Contact</h4>
+          <p>Email: support@stylecart.com</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 StyleCart | All Rights Reserved</div>
+    </footer>
+    <!-- ===== FOOTER END ===== -->
+
+</body>
+</html>

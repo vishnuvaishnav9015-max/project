@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account</title>
+    <script
+      src="https://kit.fontawesome.com/a75883bc18.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="./main.css">
+  </head>
+  <style>
+    body {
+      margin: 0px;
+      padding: 0px;
+    }
+    .main {
+      background: linear-gradient(#e6e6e6, rgb(212, 198, 198));
+      height: 600px;
+    }
+    .home {
+      display: flex;
+      gap: 20px;
+      padding-top: 25px;
+      margin-left: 120px;
+    }
+    .home i {
+      color: rgb(136, 136, 130);
+    }
+    .home a {
+      text-decoration: none;
+      color: #434141;
+    }
+    .home p {
+      margin-top: 0px;
+    }
+    .Track {
+      border-radius: 20px;
+      margin-top: 20px;
+      text-align: center;
+      padding-top: 20px;
+      background-color: rgb(255, 255, 255);
+      margin-left: 120px;
+      margin-right: 120px;
+      padding-bottom: 19px;
+      
+    }
+    .Track input {
+      width: 750px;
+      height: 40px;
+      border-radius: 10px;
+      outline: none;
+      border: 1px solid rgb(123, 122, 122);
+      padding-left: 10px;
+    }
+    #track-btn {
+      width: 750px;
+      height: 40px;
+      background-color: #ff4d6d;
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      
+    }
+     #track-btn:hover{
+       background-color: #ec2f52;
+     }
+    .lock {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+  <body>
+
+
+    <!-- ===== StyleCart Header ===== -->
+    <header class="sc-header">
+      <!-- TOP BAR -->
+      <div class="top-bar">
+        <!-- Logo -->
+        <div class="logo">
+          <img
+            src="./ChatGPT_Image_Dec_20__2025__11_41_54_AM-removebg-preview.png"
+            alt="StyleCart Logo"
+          />
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+          <input type="text" placeholder="Search for products..." />
+          <button >Search</button>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="right-menu">
+          <a href="./contact.html">Contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+      </div>
+
+      <!-- BOTTOM MENU -->
+      <nav class="bottom-menu">
+        <a href="./product.html">Shop</a>
+        <a href="./men.html">Men</a>
+        <a href="./product.html">Products</a>
+        <a href="./services.html">Services</a>
+        <a href="./header.html">Women</a>
+      </nav>
+    </header>
+
+
+    <div class="main">
+      <div class="home">
+        <a href="./header.html">Home</a><i class="fa-solid fa-angle-right"></i>
+        <p>Track Order</p>
+      </div>
+      <div class="Track">
+        <h1>Track Order</h1>
+        <input type="text" placeholder="Order ID" /><br /><br />
+        <input type="text" placeholder="Email ID" /><br /><br />
+        <button id="track-btn">Track Order</button>
+      </div>
+      <!-- <div class="lock">
+           <div> <i class="fa-solid fa-lock"></i><P>Secure Payments</P></div>
+            <i class="fa-solid fa-car-side"></i><p>Shipping in India</p>
+            <i class="fa-solid fa-thumbs-up"></i><p>Great Value & Quality</p>
+        </div> -->
+    </div>
+
+
+
+     <!-- ===== FOOTER START ===== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>StyleCart</h3>
+          <p>Your one-stop shop for trendy fashion.</p>
+        </div>
+
+        <div class="footer-box">
+          <h4>Quick Links</h4>
+          <a href="./contact.html">contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+
+        <div class="footer-box">
+          <h4>Contact</h4>
+          <p>Email: support@stylecart.com</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 StyleCart | All Rights Reserved</div>
+    </footer>
+    <!-- ===== FOOTER END ===== -->
+  </body>
+</html>

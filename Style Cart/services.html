@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services - T-shirts</title>
+  <link rel="stylesheet" href="./main.css">
+  <style>
+    * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+}
+
+.page {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  padding: 20px;
+  background: #fff;
+  border-right: 1px solid #eee;
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+}
+
+.sidebar h4 {
+  margin: 20px 0 10px;
+}
+
+.sidebar form label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.sidebar input {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.sidebar button {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  background: #4c4cff;
+  color: #fff;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 20px 30px;
+}
+
+.content-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sort select {
+  padding: 5px 10px;
+}
+
+/* Products grid: 3 column */
+.products.products-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card-img {
+  position: relative;
+  padding: 10px;
+}
+
+.card-img img {
+  width: 100%;
+  display: block;
+  border-radius: 3px;
+}
+.btn{
+  display: flex;
+  justify-content: end;
+  margin-bottom: 10px;
+}
+#btn{
+  height: 30px;
+  width: 50px;
+  background-color: #4c4cff;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Discount badge */
+.badge {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #ff5252;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+.badge.green {
+  background: #1bb55c;
+}
+
+/* Card body */
+.card-body {
+  padding: 10px 15px 15px;
+}
+
+.card-body .name {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 16px;
+  color: #000;
+}
+
+.price .old {
+  font-size: 13px;
+  color: #888;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .products.products-3 {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .products.products-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+  </style>
+</head>
+<body>
+<!-- ===== StyleCart Header ===== -->
+    <header class="sc-header">
+      <!-- TOP BAR -->
+      <div class="top-bar">
+        <!-- Logo -->
+        <div class="logo">
+          <img
+            src="./ChatGPT_Image_Dec_20__2025__11_41_54_AM-removebg-preview.png"
+            alt="StyleCart Logo"
+          />
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+          <input type="text" placeholder="Search for products..." />
+          <button>Search</button>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="right-menu">
+          <a href="./contact.html">Contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+      </div>
+
+      <!-- BOTTOM MENU -->
+      <nav class="bottom-menu">
+        <a href="./product.html">Shop</a>
+        <a href="./men.html">Men</a>
+        <a href="./product.html">Products</a>
+        <a href="./services.html">Services</a>
+        <a href="./header.html">Women</a>
+      </nav>
+    </header>
+
+    
+<div class="page">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h3>Services</h3>
+    <h4>Prices</h4>
+    <form>
+      <label>Min</label>
+      <input type="number" placeholder="Min">
+      <label>Max</label>
+      <input type="number" placeholder="Max">
+      <button type="submit">Submit</button>
+    </form>
+  </aside>
+
+  <!-- Main -->
+  <main class="content">
+    <div class="content-top">
+      <h2>Services</h2>
+      <div class="sort">
+        <span>Sort:</span>
+        <select>
+          <option>Select</option>
+          <option>Price low to high</option>
+          <option>Price high to low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="products products-3">
+
+      <div class="card">
+        <div class="card-img">
+          <img src="https://storeassets.im-cdn.com/products/64736/t-shirt6701-70879_image_1595381149_248x248_webp.jpg" alt="T-shirt6701">
+          <span class="badge">20% off</span>
+        </div>
+        <div class="card-body">
+          <p class="name">T-shirt6701</p>
+          <p class="price">
+            ₹280 <span class="old">₹350</span>
+          </p>
+          <div class="btn">
+          <button id="btn">Buy</button>
+          </div>
+        </div>
+      </div>
+
+   
+      <div class="card">
+        <div class="card-img">
+          <img src="https://storeassets.im-cdn.com/products/64736/printe-women-t-shirt-75374_image_1595394115_248x248_webp.jpg" alt="Printed Women T-shirt">
+          <span class="badge green">27% off</span>
+        </div>
+        <div class="card-body">
+          <p class="name">Printe Women T-shirt</p>
+          <p class="price">
+            ₹219 <span class="old">₹300</span>
+          </p>
+          <div class="btn">
+          <button id="btn">Buy</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">
+          <img src="https://storeassets.im-cdn.com/products/64736/printed-girls-t-shirt-75408_image_1595394679_248x248_webp.jpg" alt="Printed Girls T-shirt">
+          <span class="badge green">27% off</span>
+        </div>
+        <div class="card-body">
+          <p class="name">Printed Girls T-shirt</p>
+          <p class="price">
+            ₹219 <span class="old">₹300</span>
+          </p>
+          <div class="btn">
+          <button id="btn">Buy</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+
+
+ <!-- ===== FOOTER START ===== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>StyleCart</h3>
+          <p>Your one-stop shop for trendy fashion.</p>
+        </div>
+
+        <div class="footer-box">
+          <h4>Quick Links</h4>
+          <a href="./contact.html">contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+
+        <div class="footer-box">
+          <h4>Contact</h4>
+          <p>Email: support@stylecart.com</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 StyleCart | All Rights Reserved</div>
+    </footer>
+    <!-- ===== FOOTER END ===== -->
+</body>
+</html>

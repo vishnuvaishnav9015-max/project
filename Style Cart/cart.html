@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart System</title>
+  <script
+      src="https://kit.fontawesome.com/a75883bc18.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<style>
+    body {
+  font-family: Arial;
+  padding: 5px 10px;
+}
+h1{
+    margin-top: 30px;
+}
+
+.products {
+  display: flex;
+  gap: 80px;
+  margin-top: 40px;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 150px;
+  text-align: center;
+}
+
+button {
+  background: green;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkgreen;
+}
+h2{
+    margin-top: 25px;
+}
+#cart {
+  margin-top: 40px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+</style>
+<body>
+<!-- ===== StyleCart Header ===== -->
+    <header class="sc-header">
+      <!-- TOP BAR -->
+      <div class="top-bar">
+        <!-- Logo -->
+        <div class="logo">
+          <img
+            src="./ChatGPT_Image_Dec_20__2025__11_41_54_AM-removebg-preview.png"
+            alt="StyleCart Logo"
+          />
+        </div>
+
+        <!-- Search -->
+        <div class="search-box">
+          <input type="text" placeholder="Search for products..." />
+          <button >Search</button>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="right-menu">
+          <a href="./contact.html">Contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+      </div>
+
+      <!-- BOTTOM MENU -->
+      <nav class="bottom-menu">
+        <a href="./product.html">Shop</a>
+        <a href="./men.html">Men</a>
+        <a href="./product.html">Products</a>
+        <a href="./services.html">Services</a>
+        <a href="./header.html">Women</a>
+      </nav>
+    </header>
+
+
+<h1>My Shop</h1>
+
+<div class="products">
+  <div class="product">
+    <h3>Product 1</h3>
+    <p>₹500</p>
+    <button onclick="addToCart('Product 1', 500)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <h3>Product 2</h3>
+    <p>₹800</p>
+    <button onclick="addToCart('Product 2', 800)">Add to Cart</button>
+  </div>
+</div>
+
+<h2>Cart</h2>
+<div id="cart"></div>
+<h3 id="total">Total: ₹0</h3>
+
+
+<!-- ===== FOOTER START ===== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>StyleCart</h3>
+          <p>Your one-stop shop for trendy fashion.</p>
+        </div>
+
+        <div class="footer-box">
+          <h4>Quick Links</h4>
+          <a href="./contact.html">contact</a>
+          <a href="./Track.html">Track order</a>
+          <a href="./about.html">About</a>
+          <a href="./cart.html">Cart</a>
+        </div>
+
+        <div class="footer-box">
+          <h4>Contact</h4>
+          <p>Email: support@stylecart.com</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2025 StyleCart | All Rights Reserved</div>
+    </footer>
+    <!-- ===== FOOTER END ===== -->
+
+<script>
+    let cart = [];
+
+function addToCart(name, price) {
+  let item = cart.find(p => p.name === name);
+
+  if (item) {
+    item.quantity++;
+  } else {
+    cart.push({ name, price, quantity: 1 });
+  }
+
+  updateCart();
+}
+
+function updateCart() {
+  let cartDiv = document.getElementById("cart");
+  let total = 0;
+
+  cartDiv.innerHTML = "";
+
+  cart.forEach((item, index) => {
+    total += item.price * item.quantity;
+
+    cartDiv.innerHTML += `
+      <div class="cart-item">
+        ${item.name} (₹${item.price}) 
+        x ${item.quantity}
+        <button onclick="increase(${index})">+</button>
+        <button onclick="decrease(${index})">-</button>
+      </div>
+    `;
+  });
+
+  document.getElementById("total").innerText = "Total: ₹" + total;
+}
+
+function increase(index) {
+  cart[index].quantity++;
+  updateCart();
+}
+
+function decrease(index) {
+  if (cart[index].quantity > 1) {
+    cart[index].quantity--;
+  } else {
+    cart.splice(index, 1);
+  }
+  updateCart();
+}
+</script>
+</body>
+</html>

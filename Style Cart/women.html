@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Women Tops</title>
+  <link rel="stylesheet" href="./main.css">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+    }
+
+    /* Row of 4 products */
+    .products-row {
+      max-width: 1200px;
+      margin: 25px auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    /* Card */
+    .p-card {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+
+    .p-card:hover {
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Image area */
+    .p-img {
+      position: relative;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .p-img img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Discount badge */
+    .p-badge {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: #1bb55c;
+      color: #fff;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 3px;
+    }
+
+    /* Text area */
+    .p-info {
+      padding: 10px 15px 15px;
+    }
+
+    .p-name {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .p-price {
+      font-size: 16px;
+      color: #000;
+    }
+
+    .p-old {
+      font-size: 13px;
+      color: #888;
+      text-decoration: line-through;
+      margin-left: 8px;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: end;
+      margin-bottom: 10px;
+    }
+
+    #btn {
+      height: 30px;
+      width: 50px;
+      background-color: #4c4cff;
+      border: none;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* Responsive: 2 cards per row on tablet, 1 on mobile */
+    @media (max-width: 900px) {
+      .products-row {
+        grid-template-columns: repeat(2, minmax(200px, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .products-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== StyleCart Header ===== -->
+  <header class="sc-header">
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="./ChatGPT_Image_Dec_20__2025__11_41_54_AM-removebg-preview.png" alt="StyleCart Logo" />
+      </div>
+
+      <!-- Search -->
+      <div class="search-box">
+        <input type="text" placeholder="Search for products..." />
+        <button>Search</button>
+      </div>
+
+      <!-- Right Menu -->
+      <div class="right-menu">
+        <a href="./contact.html">Contact</a>
+        <a href="./Track.html">Track order</a>
+        <a href="./about.html">About</a>
+        <a href="./cart.html">Cart</a>
+      </div>
+    </div>
+
+    <!-- BOTTOM MENU -->
+    <nav class="bottom-menu">
+      <a href="./product.html">Shop</a>
+      <a href="./men.html">Men</a>
+      <a href="./product.html">Products</a>
+      <a href="./services.html">Services</a>
+      <a href="./header.html">Women</a>
+    </nav>
+  </header>
+
+
+  <div class="products-row">
+
+    <!-- Card 1 -->
+    <div class="p-card">
+      <div class="p-img">
+        <img
+          src="https://storeassets.im-cdn.com/products/64736/printed-men-formal-shirts-86979_image_1595812307_248x248_webp.png"
+          alt="Printed Men Formal Shirts">
+        <span class="p-badge">16% off</span>
+      </div>
+      <div class="p-info">
+        <p class="p-name">Printed Men Formal Shirts</p>
+        <p class="p-price">
+          ₹380
+          <span class="p-old">₹450</span>
+        </p>
+        <div class="btn">
+          <button id="btn">Buy</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="p-card">
+      <div class="p-img">
+        <img
+          src="https://storeassets.im-cdn.com/temp/cuploads/ap-south-1:4e817cf9-6106-4c9a-812b-7b3dc4ec5bd1/stylecart-1/products/1595482020959WhatsApp-Image-2020-07-23-at-10.06.17-AM_248x248_webp.jpeg"
+          alt="CROPTOP">
+        <span class="p-badge">17% off</span>
+      </div>
+      <div class="p-info">
+        <p class="p-name">CROPTOP</p>
+        <p class="p-price">
+          ₹289
+          <span class="p-old">₹350</span>
+        </p>
+        <div class="btn">
+          <button id="btn">Buy</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="p-card">
+      <div class="p-img">
+        <img
+          src="https://storeassets.im-cdn.com/temp/cuploads/ap-south-1:4e817cf9-6106-4c9a-812b-7b3dc4ec5bd1/stylecart-1/products/1595481762475WhatsApp-Image-2020-07-23-at-10.06.14-AM--1-_248x248_webp.jpeg"
+          alt="REDWHTCHECK">
+        <span class="p-badge">27% off</span>
+      </div>
+      <div class="p-info">
+        <p class="p-name">REDWHTCHECK</p>
+        <p class="p-price">
+          ₹219
+          <span class="p-old">₹299</span>
+        </p>
+        <div class="btn">
+          <button id="btn">Buy</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="p-card">
+      <div class="p-img">
+        <img src="https://storeassets.im-cdn.com/products/64736/multiprint-76812_image_1595461795_248x248_webp.jpeg"
+          alt="MULTIPRINT">
+        <span class="p-badge">33% off</span>
+      </div>
+      <div class="p-info">
+        <p class="p-name">MULTIPRINT</p>
+        <p class="p-price">
+          ₹199
+          <span class="p-old">₹299</span>
+        </p>
+        <div class="btn">
+          <button id="btn">Buy</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- ===== FOOTER START ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-box">
+        <h3>StyleCart</h3>
+        <p>Your one-stop shop for trendy fashion.</p>
+      </div>
+
+      <div class="footer-box">
+        <h4>Quick Links</h4>
+        <a href="./contact.html">contact</a>
+        <a href="./Track.html">Track order</a>
+        <a href="./about.html">About</a>
+        <a href="./cart.html">Cart</a>
+      </div>
+
+      <div class="footer-box">
+        <h4>Contact</h4>
+        <p>Email: support@stylecart.com</p>
+        <p>Phone: +91 98765 43210</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2025 StyleCart | All Rights Reserved</div>
+  </footer>
+  <!-- ===== FOOTER END ===== -->
+</body>
+
+</html>
